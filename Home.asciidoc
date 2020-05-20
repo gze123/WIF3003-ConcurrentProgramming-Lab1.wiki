@@ -1,3 +1,5 @@
+image::https://d1yjjnpx0p53s8.cloudfront.net/styles/logo-original-577x577/s3/052015/logo_um_bm.png?itok=srjcDflj[l]
+
 WIF3003 Concurrent Programming
 
 Project Progress Report
