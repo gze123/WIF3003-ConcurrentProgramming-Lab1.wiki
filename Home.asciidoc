@@ -1,4 +1,4 @@
-image::https://d1yjjnpx0p53s8.cloudfront.net/styles/logo-original-577x577/s3/052015/logo_um_bm.png?itok=srjcDflj[l]
+image::https://static.wixstatic.com/media/ca3993_d957bedd15a34918840eada729a381ac~mv2_d_3256_2111_s_2.png/v1/fill/w_184,h_119,al_c,q_85,usm_0.66_1.00_0.01/Logo%20UM%20-%20BM%20colour.webp[a]
 
 WIF3003 Concurrent Programming
 
@@ -19,8 +19,36 @@ ANG CHUN WAH  17159129/1
 
 TEO XINYI     17122278/1
 
-Table of Contents
  
+1.0 Team Formation and Roles
+
+Role Description
+
+* GAN ZIY EN
+
+Distribute the task among group members.
+
+Track the progress of the project.
+
+Maintain code readability.
+
+* ENG TZE QIAN 
+
+Responsible in program design and algorithms.
+
+Visualisation of the process by drawing edges out.
+
+* ANG CHUN WAH 
+
+Research for efficient data representation and processing.
+
+Visualisation of end results.
+
+* TEO XINYI
+
+Record the progress of the program, minutes of the meeting.
+
+Document the project in the wiki.
 
 
 
