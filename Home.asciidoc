@@ -9,8 +9,8 @@ Lecturer: Associate Prof. Dr. Chiew Thiam Kian
 
 Team members:
 
-NAME
-MATRIC NUMBER
+NAME MATRIC NUMBER
+
 * GAN ZIY EN    17109203/1
 
 * ENG TZE QIAN  17146837/1
